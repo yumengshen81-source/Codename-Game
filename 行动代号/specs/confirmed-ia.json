@@ -1,0 +1,7 @@
+{
+  "visual_direction_raw": "方向 A：纸质拼贴派对（Paper Collage Party）。Convention Track，温暖手作基调。Feel：朋友围坐桌游，手工拼贴，欢闹聚会能量。Color：暖调纸白底 #F5F0E8，水彩印章红 #C0392B，石板蓝 #2C5282，墨色黑 #1A1A1A，辅助暖米 #E8DFD0。Texture：粗糙纸张纹理、撕边卡片、和纸胶带条纹与波点、铅笔素描桌游棋子。Motion：卡片翻转带物理厚重感；禁忌梗落下如盖红章砰一声；卡片入场像随手丢上桌、带细微随机旋转角度（±3°）。Layout：平铺桌面感，5×5 词卡网格像实体纸牌散落在亚麻桌布上；卡片带轻微随机偏转；拍立得相框用于头像/结算；档案夹标签用于主题选择。",
+  "pages_raw": "8页：home（首页）、theme-select（主题选择，9张主题卡含乱入模式）、room-lobby（房间大厅，创建/加入，分队，选队长）、game-board（对局主场）含 clue-give（出题视角，队长全彩词卡）和 clue-guess（猜词视角，队员灰色词卡实时翻牌）、result（结算页，胜负+复盘+分享卡）",
+  "navigation_raw": "单视窗弹出，纸片堆叠层级，window.App.transitionTo(pageId, params?) 切换页面，window.App.goBack() 返回",
+  "frozen_structure": "页面路由：home → theme-select → room-lobby → game-board（含 clue-give/clue-guess 视角切换）→ result。数据层：src/data/wordbank.ts（完整1700+词内联）、src/data/forbidden.ts（各主题禁忌梗词组）、src/data/app.json（entryPage: home）。状态层：每页独立 Zustand store，核心 GameStore 含 roomCode/theme/phase/teams/cards/clueHistory/winner。联机模拟：BroadcastChannel + localStorage，无需 Firebase。",
+  "wireframe_resource_id": "image-2LMz"
+}

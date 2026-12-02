@@ -1,0 +1,130 @@
+{
+  "page": "room-lobby",
+  "snapshots": [
+    {
+      "id": "room-lobby-baseline",
+      "name": "Default Room State",
+      "purpose": "Baseline: 3-player room (red team leader, blue team, red team) with classic theme. Verifies player list, team colors, leader crown icon, and action buttons render correctly.",
+      "priority": "p0",
+      "state": {
+        "roomCode": "A3F7K2",
+        "players": [
+          {
+            "id": "1",
+            "name": "我",
+            "team": "red",
+            "isLeader": false
+          },
+          {
+            "id": "2",
+            "name": "玩家2",
+            "team": "blue",
+            "isLeader": false
+          },
+          {
+            "id": "3",
+            "name": "玩家3",
+            "team": "red",
+            "isLeader": false
+          }
+        ],
+        "myId": "1",
+        "themeId": "classic"
+      }
+    },
+    {
+      "id": "room-lobby-leader-assigned",
+      "name": "Player with Leader Crown",
+      "purpose": "Verify leader state: red team leader (player 1) displays crown icon instead of '当队长' button; other players show interaction affordance.",
+      "priority": "p1",
+      "state": {
+        "roomCode": "A3F7K2",
+        "players": [
+          {
+            "id": "1",
+            "name": "我",
+            "team": "red",
+            "isLeader": true
+          },
+          {
+            "id": "2",
+            "name": "玩家2",
+            "team": "blue",
+            "isLeader": false
+          },
+          {
+            "id": "3",
+            "name": "玩家3",
+            "team": "red",
+            "isLeader": false
+          }
+        ],
+        "myId": "1",
+        "themeId": "classic"
+      }
+    },
+    {
+      "id": "room-lobby-team-switched",
+      "name": "Player Switched to Blue Team",
+      "purpose": "Verify team reassignment and team-switch button availability: myId player moved to blue team, swap button now points back to red.",
+      "priority": "p1",
+      "state": {
+        "roomCode": "A3F7K2",
+        "players": [
+          {
+            "id": "1",
+            "name": "我",
+            "team": "blue",
+            "isLeader": false
+          },
+          {
+            "id": "2",
+            "name": "玩家2",
+            "team": "blue",
+            "isLeader": false
+          },
+          {
+            "id": "3",
+            "name": "玩家3",
+            "team": "red",
+            "isLeader": false
+          }
+        ],
+        "myId": "1",
+        "themeId": "classic"
+      }
+    },
+    {
+      "id": "room-lobby-theme-variant",
+      "name": "Different Theme (Alternate Session)",
+      "purpose": "Verify theme context is carried and persisted: themeId updated to represent alternate theme choice passed to game-board.",
+      "priority": "p2",
+      "state": {
+        "roomCode": "A3F7K2",
+        "players": [
+          {
+            "id": "1",
+            "name": "我",
+            "team": "red",
+            "isLeader": false
+          },
+          {
+            "id": "2",
+            "name": "玩家2",
+            "team": "blue",
+            "isLeader": false
+          },
+          {
+            "id": "3",
+            "name": "玩家3",
+            "team": "red",
+            "isLeader": false
+          }
+        ],
+        "myId": "1",
+        "themeId": "steampunk"
+      }
+    }
+  ],
+  "_zkStateBundleSha256": "774592434bb6f96b4dff775c4d2075b6903fbb9aec872e90b36c632355f2b9e5"
+}

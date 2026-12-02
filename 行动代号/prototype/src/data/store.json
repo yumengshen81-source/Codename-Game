@@ -1,0 +1,49 @@
+{
+  "themes": [
+    {
+      "id": "classic",
+      "name": "经典模式",
+      "label": "大世界混搭"
+    },
+    {
+      "id": "zhuanhuan",
+      "name": "甄嬛传",
+      "label": "后宫权谋"
+    },
+    {
+      "id": "qianbansheng",
+      "name": "我的前半生",
+      "label": "都市离婚职场"
+    },
+    {
+      "id": "wulin",
+      "name": "武林外传",
+      "label": "江湖喜剧"
+    },
+    {
+      "id": "qianfu",
+      "name": "潜伏",
+      "label": "谍战悬疑"
+    },
+    {
+      "id": "shibing",
+      "name": "士兵突击",
+      "label": "军旅热血"
+    },
+    {
+      "id": "aiqing",
+      "name": "爱情公寓",
+      "label": "青春都市"
+    },
+    {
+      "id": "xiaoshidai",
+      "name": "小时代",
+      "label": "奢华都市闺蜜"
+    },
+    {
+      "id": "luanru",
+      "name": "乱入模式",
+      "label": "所有剧一起上"
+    }
+  ]
+}

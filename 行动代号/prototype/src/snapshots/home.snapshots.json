@@ -1,0 +1,13 @@
+{
+  "page": "home",
+  "snapshots": [
+    {
+      "id": "home-baseline",
+      "name": "Home Page Default",
+      "purpose": "Verify landing page renders with both CTA buttons visible and all decorative background cards in place.",
+      "priority": "p0",
+      "state": {}
+    }
+  ],
+  "_zkStateBundleSha256": "9e0dc78235c1d1d4d5eb7b914cf112b484e2eba86c78b068abb85a4e190088a9"
+}

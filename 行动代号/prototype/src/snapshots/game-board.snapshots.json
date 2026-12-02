@@ -1,0 +1,766 @@
+{
+  "page": "game-board",
+  "snapshots": [
+    {
+      "id": "game-board-baseline-leader",
+      "name": "Game Board — Leader View (Baseline)",
+      "purpose": "Leader can see all card colors unrevealed. Clue input panel visible. Documents leader role-branch and board visibility.",
+      "priority": "p0",
+      "state": {
+        "cards": [
+          {
+            "id": "c0",
+            "word": "火",
+            "belong": "red",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c1",
+            "word": "树",
+            "belong": "red",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c2",
+            "word": "水",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c3",
+            "word": "石",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c4",
+            "word": "毒",
+            "belong": "forbidden",
+            "revealed": false,
+            "sourceTheme": null
+          },
+          {
+            "id": "c5",
+            "word": "风",
+            "belong": "red",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c6",
+            "word": "云",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c7",
+            "word": "雪",
+            "belong": "neutral",
+            "revealed": false,
+            "sourceTheme": null
+          },
+          {
+            "id": "c8",
+            "word": "冰",
+            "belong": "red",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c9",
+            "word": "雨",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c10",
+            "word": "雷",
+            "belong": "neutral",
+            "revealed": false,
+            "sourceTheme": null
+          },
+          {
+            "id": "c11",
+            "word": "电",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c12",
+            "word": "光",
+            "belong": "red",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c13",
+            "word": "影",
+            "belong": "neutral",
+            "revealed": false,
+            "sourceTheme": null
+          },
+          {
+            "id": "c14",
+            "word": "月",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c15",
+            "word": "星",
+            "belong": "red",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c16",
+            "word": "日",
+            "belong": "neutral",
+            "revealed": false,
+            "sourceTheme": null
+          },
+          {
+            "id": "c17",
+            "word": "天",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c18",
+            "word": "地",
+            "belong": "red",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c19",
+            "word": "海",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c20",
+            "word": "山",
+            "belong": "red",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c21",
+            "word": "河",
+            "belong": "neutral",
+            "revealed": false,
+            "sourceTheme": null
+          },
+          {
+            "id": "c22",
+            "word": "谷",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c23",
+            "word": "林",
+            "belong": "red",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c24",
+            "word": "野",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          }
+        ],
+        "currentTurn": "red",
+        "myTeam": "red",
+        "isLeader": true,
+        "clueWord": "",
+        "clueNum": ""
+      }
+    },
+    {
+      "id": "game-board-guesser-view",
+      "name": "Game Board — Guesser View (Non-Leader)",
+      "purpose": "Guesser cannot see unrevealed card colors. Clue input hidden; clue display visible when clue provided. Demonstrates non-leader role-branch.",
+      "priority": "p0",
+      "state": {
+        "cards": [
+          {
+            "id": "c0",
+            "word": "火",
+            "belong": "red",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c1",
+            "word": "树",
+            "belong": "red",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c2",
+            "word": "水",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c3",
+            "word": "石",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c4",
+            "word": "毒",
+            "belong": "forbidden",
+            "revealed": false,
+            "sourceTheme": null
+          },
+          {
+            "id": "c5",
+            "word": "风",
+            "belong": "red",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c6",
+            "word": "云",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c7",
+            "word": "雪",
+            "belong": "neutral",
+            "revealed": false,
+            "sourceTheme": null
+          },
+          {
+            "id": "c8",
+            "word": "冰",
+            "belong": "red",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c9",
+            "word": "雨",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c10",
+            "word": "雷",
+            "belong": "neutral",
+            "revealed": false,
+            "sourceTheme": null
+          },
+          {
+            "id": "c11",
+            "word": "电",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c12",
+            "word": "光",
+            "belong": "red",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c13",
+            "word": "影",
+            "belong": "neutral",
+            "revealed": false,
+            "sourceTheme": null
+          },
+          {
+            "id": "c14",
+            "word": "月",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c15",
+            "word": "星",
+            "belong": "red",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c16",
+            "word": "日",
+            "belong": "neutral",
+            "revealed": false,
+            "sourceTheme": null
+          },
+          {
+            "id": "c17",
+            "word": "天",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c18",
+            "word": "地",
+            "belong": "red",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c19",
+            "word": "海",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c20",
+            "word": "山",
+            "belong": "red",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c21",
+            "word": "河",
+            "belong": "neutral",
+            "revealed": false,
+            "sourceTheme": null
+          },
+          {
+            "id": "c22",
+            "word": "谷",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c23",
+            "word": "林",
+            "belong": "red",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c24",
+            "word": "野",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          }
+        ],
+        "currentTurn": "red",
+        "myTeam": "red",
+        "isLeader": false,
+        "clueWord": "自然",
+        "clueNum": "5"
+      }
+    },
+    {
+      "id": "game-board-mid-game-reveals",
+      "name": "Game Board — Mid-Game with Reveals",
+      "purpose": "Several cards revealed. Demonstrates card reveal state, team color display, and overlay indicators (checkmark for own team, X for other).",
+      "priority": "p1",
+      "state": {
+        "cards": [
+          {
+            "id": "c0",
+            "word": "火",
+            "belong": "red",
+            "revealed": true,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c1",
+            "word": "树",
+            "belong": "red",
+            "revealed": true,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c2",
+            "word": "水",
+            "belong": "blue",
+            "revealed": true,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c3",
+            "word": "石",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c4",
+            "word": "毒",
+            "belong": "forbidden",
+            "revealed": false,
+            "sourceTheme": null
+          },
+          {
+            "id": "c5",
+            "word": "风",
+            "belong": "red",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c6",
+            "word": "云",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c7",
+            "word": "雪",
+            "belong": "neutral",
+            "revealed": true,
+            "sourceTheme": null
+          },
+          {
+            "id": "c8",
+            "word": "冰",
+            "belong": "red",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c9",
+            "word": "雨",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c10",
+            "word": "雷",
+            "belong": "neutral",
+            "revealed": false,
+            "sourceTheme": null
+          },
+          {
+            "id": "c11",
+            "word": "电",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c12",
+            "word": "光",
+            "belong": "red",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c13",
+            "word": "影",
+            "belong": "neutral",
+            "revealed": false,
+            "sourceTheme": null
+          },
+          {
+            "id": "c14",
+            "word": "月",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c15",
+            "word": "星",
+            "belong": "red",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c16",
+            "word": "日",
+            "belong": "neutral",
+            "revealed": false,
+            "sourceTheme": null
+          },
+          {
+            "id": "c17",
+            "word": "天",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c18",
+            "word": "地",
+            "belong": "red",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c19",
+            "word": "海",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c20",
+            "word": "山",
+            "belong": "red",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c21",
+            "word": "河",
+            "belong": "neutral",
+            "revealed": false,
+            "sourceTheme": null
+          },
+          {
+            "id": "c22",
+            "word": "谷",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c23",
+            "word": "林",
+            "belong": "red",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c24",
+            "word": "野",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          }
+        ],
+        "currentTurn": "blue",
+        "myTeam": "red",
+        "isLeader": false,
+        "clueWord": "",
+        "clueNum": ""
+      }
+    },
+    {
+      "id": "game-board-blue-turn",
+      "name": "Game Board — Blue Team's Turn",
+      "purpose": "Turn switched to blue. Header indicator updates. Buttons disabled for red guesser. Demonstrates turn-switching branch.",
+      "priority": "p1",
+      "state": {
+        "cards": [
+          {
+            "id": "c0",
+            "word": "火",
+            "belong": "red",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c1",
+            "word": "树",
+            "belong": "red",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c2",
+            "word": "水",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c3",
+            "word": "石",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c4",
+            "word": "毒",
+            "belong": "forbidden",
+            "revealed": false,
+            "sourceTheme": null
+          },
+          {
+            "id": "c5",
+            "word": "风",
+            "belong": "red",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c6",
+            "word": "云",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c7",
+            "word": "雪",
+            "belong": "neutral",
+            "revealed": false,
+            "sourceTheme": null
+          },
+          {
+            "id": "c8",
+            "word": "冰",
+            "belong": "red",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c9",
+            "word": "雨",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c10",
+            "word": "雷",
+            "belong": "neutral",
+            "revealed": false,
+            "sourceTheme": null
+          },
+          {
+            "id": "c11",
+            "word": "电",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c12",
+            "word": "光",
+            "belong": "red",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c13",
+            "word": "影",
+            "belong": "neutral",
+            "revealed": false,
+            "sourceTheme": null
+          },
+          {
+            "id": "c14",
+            "word": "月",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c15",
+            "word": "星",
+            "belong": "red",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c16",
+            "word": "日",
+            "belong": "neutral",
+            "revealed": false,
+            "sourceTheme": null
+          },
+          {
+            "id": "c17",
+            "word": "天",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c18",
+            "word": "地",
+            "belong": "red",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c19",
+            "word": "海",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c20",
+            "word": "山",
+            "belong": "red",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c21",
+            "word": "河",
+            "belong": "neutral",
+            "revealed": false,
+            "sourceTheme": null
+          },
+          {
+            "id": "c22",
+            "word": "谷",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c23",
+            "word": "林",
+            "belong": "red",
+            "revealed": false,
+            "sourceTheme": "nature"
+          },
+          {
+            "id": "c24",
+            "word": "野",
+            "belong": "blue",
+            "revealed": false,
+            "sourceTheme": "nature"
+          }
+        ],
+        "currentTurn": "blue",
+        "myTeam": "red",
+        "isLeader": false,
+        "clueWord": "",
+        "clueNum": ""
+      }
+    }
+  ],
+  "_zkStateBundleSha256": "b17289c382aa44768357e407e463fdb22da658013e05e7ac6dce2e73ff4a1053"
+}

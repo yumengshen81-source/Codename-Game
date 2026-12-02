@@ -1,0 +1,76 @@
+{
+  "page": "result",
+  "snapshots": [
+    {
+      "id": "result-red-team-win",
+      "name": "Red Team Victory",
+      "purpose": "Verify red team victory display with correct icon (Crown), text, colors (brand-primary), and normal card rotation.",
+      "priority": "p0",
+      "state": {
+        "winner": "red",
+        "stats": {
+          "time": "08:42",
+          "flips": 15,
+          "bombs": 1
+        },
+        "isGenerating": false,
+        "showPreview": false
+      }
+    },
+    {
+      "id": "result-blue-team-win",
+      "name": "Blue Team Victory",
+      "purpose": "Verify blue team victory display with correct icon (Crown), text, colors (brand-secondary), and normal card rotation.",
+      "priority": "p0",
+      "state": {
+        "winner": "blue",
+        "stats": {
+          "time": "10:15",
+          "flips": 18,
+          "bombs": 2
+        },
+        "isGenerating": false,
+        "showPreview": false
+      }
+    },
+    {
+      "id": "result-forbidden-trigger",
+      "name": "Forbidden Trigger (Bomb Hit)",
+      "purpose": "Verify bomb/forbidden trigger display with ShieldAlert icon, alternative heading text (踩雷了！), brand-primary color, and rotated card (rotate-2).",
+      "priority": "p0",
+      "state": {
+        "winner": "forbidden",
+        "stats": {
+          "time": "05:30",
+          "flips": 8,
+          "bombs": 1
+        },
+        "isGenerating": false,
+        "showPreview": false
+      }
+    },
+    {
+      "id": "result-card-generating",
+      "name": "Share Card Generating",
+      "purpose": "Verify button disabled state and loading spinner displayed during share card generation.",
+      "priority": "p1",
+      "state": {
+        "winner": "red",
+        "isGenerating": true,
+        "showPreview": false
+      }
+    },
+    {
+      "id": "result-preview-modal-open",
+      "name": "Preview Modal Open",
+      "purpose": "Verify preview modal renders with generated card image and download/close buttons.",
+      "priority": "p1",
+      "state": {
+        "winner": "red",
+        "isGenerating": false,
+        "showPreview": true
+      }
+    }
+  ],
+  "_zkStateBundleSha256": "58ee433fa9e71f362d3f64f62685f454c6cd19adedb2409570a09876e65a0f35"
+}

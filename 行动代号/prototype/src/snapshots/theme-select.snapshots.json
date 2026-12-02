@@ -1,0 +1,24 @@
+{
+  "page": "theme-select",
+  "snapshots": [
+    {
+      "id": "theme-select-baseline",
+      "name": "No Theme Selected",
+      "purpose": "Baseline: all theme cards rendered without selection highlight, standard blur effect, no action button visible.",
+      "priority": "p0",
+      "state": {
+        "selectedThemeId": null
+      }
+    },
+    {
+      "id": "theme-select-classic-selected",
+      "name": "Classic Theme Selected",
+      "purpose": "Representative selection state: one card highlighted with ring, reduced blur, action button visible.",
+      "priority": "p0",
+      "state": {
+        "selectedThemeId": "classic"
+      }
+    }
+  ],
+  "_zkStateBundleSha256": "1fc50ffb5951fae5a53d54d1332f5e44edc84d3e19f1eec21458dd9cde8a8b74"
+}
